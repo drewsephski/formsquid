@@ -49,3 +49,7 @@ next-env.d.ts
 
 prompt.xml
 /scripts/security-audit.ts
+
+# large media files
+*.mp4
+*.mov
