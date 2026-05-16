@@ -1,4 +1,4 @@
-# Ikiform
+# Formsquid
 
 <br />
 <br />
@@ -9,7 +9,7 @@
 <br />
 <br />
 
-Ikiform is a modern, AI-powered form builder and analytics platform. It allows users to create, manage, and analyze forms with advanced features such as AI-assisted form creation, analytics, and integrations.
+Formsquid is a modern, AI-powered form builder and analytics platform. It allows users to create, manage, and analyze forms with advanced features such as AI-assisted form creation, analytics, and integrations.
 
 Built with Next.js App Router, React, Supabase, and Tailwind CSS.
 
@@ -142,7 +142,7 @@ bun run agent:live-login -- http://127.0.0.1:3000
 ## Project Structure
 
 ```plaintext
-Ikiform/
+Formsquid/
 ├── e2e/                          # Playwright E2E and regression specs
 ├── public/                       # Static assets + generated robots/sitemap
 ├── scripts/
@@ -163,4 +163,5 @@ Ikiform/
 
 ## Roadmap
 
-[https://www.ikiform.com/roadmap](https://www.ikiform.com/roadmap)
+[https://www.formsquid.com/roadmap](https://www.formsquid.com/roadmap)
+# formsquid
