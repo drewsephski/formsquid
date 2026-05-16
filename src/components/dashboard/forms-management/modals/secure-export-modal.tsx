@@ -210,7 +210,7 @@ export function SecureExportModal({
 			const encryptedBlob = await exportFormSecure(form, passphrase);
 			const title = sanitizeFilenameSegment(exportTitle);
 			const timestamp = formatTimestampForFilename(new Date());
-			const filename = `${title}-${timestamp}.ikiform`;
+			const filename = `${title}-${timestamp}.formsquid`;
 
 			const url = URL.createObjectURL(encryptedBlob);
 			const anchor = document.createElement("a");
@@ -238,7 +238,7 @@ export function SecureExportModal({
 				<DialogHeader className="shrink-0">
 					<DialogTitle>Export Form (Secure)</DialogTitle>
 					<DialogDescription>
-						Create an encrypted <code>.ikiform</code> file for this form. You
+						Create an encrypted <code>.formsquid</code> file for this form. You
 						will need the same passphrase to import it.
 					</DialogDescription>
 				</DialogHeader>

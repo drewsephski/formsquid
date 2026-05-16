@@ -3,48 +3,48 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
 	title: {
 		default: "Privacy Policy",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Read the Privacy Policy for Ikiform. Learn how we collect, use, and protect your personal data when you use our form builder services.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Read the Privacy Policy for Formsquid. Learn how we collect, use, and protect your personal data when you use our form builder services.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com"),
+	metadataBase: new URL("https://www.formsquid.com"),
 	alternates: {
 		canonical: "/legal/privacy",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/legal/privacy",
-		siteName: "Ikiform",
+		url: "https://www.formsquid.com/legal/privacy",
+		siteName: "Formsquid",
 		title: "Privacy Policy",
 		description:
-			"Read the Privacy Policy for Ikiform. Learn how we collect, use, and protect your personal data when you use our form builder services.",
+			"Read the Privacy Policy for Formsquid. Learn how we collect, use, and protect your personal data when you use our form builder services.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXignnnbuLKoBGdrcNZ1v6W3QOjouaypsXtEPR07S",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform Privacy Policy",
+				alt: "Formsquid Privacy Policy",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
 		title: "Privacy Policy",
 		description:
-			"Read the Privacy Policy for Ikiform. Learn how we collect, use, and protect your personal data when you use our form builder services.",
+			"Read the Privacy Policy for Formsquid. Learn how we collect, use, and protect your personal data when you use our form builder services.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXignnnbuLKoBGdrcNZ1v6W3QOjouaypsXtEPR07S",
 		],
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 	keywords: [
 		"privacy",
 		"data protection",
-		"Ikiform",
+		"Formsquid",
 		"form builder privacy",
 		"user data",
 		"data security",

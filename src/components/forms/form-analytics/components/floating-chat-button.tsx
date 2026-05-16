@@ -15,11 +15,11 @@ export const FloatingChatButton: React.FC<FloatingChatButtonProps> = ({
 			size="icon"
 		>
 			<Image
-				alt="Ikiform"
+				alt="Formsquid"
 				className={"pointer-events-none cursor-pointer rounded-xl"}
-				height={100}
-				src="/logo.svg"
-				width={100}
+				height={150}
+				src="/squid.png"
+				width={150}
 			/>
 		</Button>
 	</div>

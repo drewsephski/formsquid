@@ -132,7 +132,7 @@ export function ShareFormModal({
 		setDownloading(true);
 		try {
 			const link = document.createElement("a");
-			link.download = `ikiform-qr-${formId}.png`;
+			link.download = `formsquid-qr-${formId}.png`;
 			link.href = qrCodeDataUrl;
 			document.body.appendChild(link);
 			link.click();

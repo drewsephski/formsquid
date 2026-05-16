@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { OnboardingTutorial } from "./onboarding-tutorial";
 import {
 	ResizableHandle,
 	ResizablePanel,
@@ -30,7 +31,26 @@ export function AIBuilderClient() {
 	const { hasPremium, checkingPremium: checking } = usePremiumStatus(user);
 	const [chatDrawerOpen, setChatDrawerOpen] = useState(false);
 	const [showSuggestions, setShowSuggestions] = useState(true);
+	const [showOnboarding, setShowOnboarding] = useState(true);
 	const errorLiveRegionRef = useRef<HTMLDivElement | null>(null);
+
+	// Check if user has seen onboarding
+	useEffect(() => {
+		const hasSeenOnboarding = localStorage.getItem("hasSeenOnboarding");
+		if (hasSeenOnboarding) {
+			setShowOnboarding(false);
+		}
+	}, []);
+
+	const handleOnboardingComplete = () => {
+		localStorage.setItem("hasSeenOnboarding", "true");
+		setShowOnboarding(false);
+	};
+
+	const handleOnboardingSkip = () => {
+		localStorage.setItem("hasSeenOnboarding", "true");
+		setShowOnboarding(false);
+	};
 
 	const {
 		messages,
@@ -123,14 +143,21 @@ export function AIBuilderClient() {
 	);
 
 	return (
-		<PremiumGuard
-			authLoading={authLoading}
-			checking={checking}
-			hasPremium={hasPremium}
-			user={user}
-			useSkeleton
-		>
-			<div
+		<>
+			{showOnboarding && (
+				<OnboardingTutorial
+					onComplete={handleOnboardingComplete}
+					onSkip={handleOnboardingSkip}
+				/>
+			)}
+			<PremiumGuard
+				authLoading={authLoading}
+				checking={checking}
+				hasPremium={hasPremium}
+				user={user}
+				useSkeleton
+			>
+				<div
 				className="flex h-screen w-full flex-col gap-4 bg-background motion-reduce:animate-none motion-reduce:transition-none md:flex-row"
 				id="main-content"
 				role="main"
@@ -213,5 +240,6 @@ export function AIBuilderClient() {
 				/>
 			</div>
 		</PremiumGuard>
+		</>
 	);
 }

@@ -87,7 +87,7 @@ export class ApiEngine implements PrepopulationEngine {
 		try {
 			const headers = {
 				"Content-Type": "application/json",
-				"User-Agent": "Ikiform-Prepopulation/1.0",
+				"User-Agent": "Formsquid-Prepopulation/1.0",
 				...config.apiHeaders,
 			};
 

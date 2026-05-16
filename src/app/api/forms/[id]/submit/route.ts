@@ -257,7 +257,7 @@ export async function POST(
 				message:
 					notifications.message ||
 					`You have received a new submission on your form: ${form.schema.settings.title}.`,
-				analyticsUrl: `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.ikiform.com"}/dashboard/forms/${formId}/analytics`,
+				analyticsUrl: `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.formsquid.com"}/dashboard/forms/${formId}/analytics`,
 				customLinks: notifications.customLinks || [],
 			}).catch((e) =>
 				console.error("[Notification] Notification send error:", e)

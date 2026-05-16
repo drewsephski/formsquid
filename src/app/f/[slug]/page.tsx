@@ -21,7 +21,7 @@ export async function generateMetadata({
 		if (!form) return {};
 
 		const metadata = form.schema?.settings?.metadata || {};
-		const baseUrl = "https://www.ikiform.com";
+		const baseUrl = "https://www.formsquid.com";
 		const formUrl = `${baseUrl}/f/${slug}`;
 
 		const title = metadata.title || getPublicFormTitle(form.schema);

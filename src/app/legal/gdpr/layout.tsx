@@ -3,48 +3,48 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
 	title: {
 		default: "GDPR Policy",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Read the GDPR compliance policy for Ikiform. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Read the GDPR compliance policy for Formsquid. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com"),
+	metadataBase: new URL("https://www.formsquid.com"),
 	alternates: {
 		canonical: "/legal/gdpr",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/legal/gdpr",
-		siteName: "Ikiform",
+		url: "https://www.formsquid.com/legal/gdpr",
+		siteName: "Formsquid",
 		title: "GDPR Policy",
 		description:
-			"Read the GDPR compliance policy for Ikiform. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
+			"Read the GDPR compliance policy for Formsquid. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXignhrc5N8DBT29Qu5klgESNMszwcjWdHV16L8yY",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform GDPR Policy",
+				alt: "Formsquid GDPR Policy",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
 		title: "GDPR Policy",
 		description:
-			"Read the GDPR compliance policy for Ikiform. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
+			"Read the GDPR compliance policy for Formsquid. Learn how we protect your data, comply with EU regulations, and support your privacy rights.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXignhrc5N8DBT29Qu5klgESNMszwcjWdHV16L8yY",
 		],
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
 		"data protection",
 		"compliance",
 		"EU regulations",
-		"Ikiform",
+		"Formsquid",
 		"form builder privacy",
 		"data rights",
 		"user rights",

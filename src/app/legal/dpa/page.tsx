@@ -13,7 +13,7 @@ export default function DPA() {
 				<h2 className="font-semibold text-2xl">1. Introduction</h2>
 				<p>
 					This Data Processing Agreement ("DPA") is part of the Terms of Service
-					("Principal Agreement") between Ikiform ("Processor", "we", "us", or
+					("Principal Agreement") between Formsquid ("Processor", "we", "us", or
 					"our") and you ("Controller", "Customer", "you").
 				</p>
 				<p>
@@ -51,7 +51,7 @@ export default function DPA() {
 				<h2 className="font-semibold text-2xl">3. Scope and Roles</h2>
 				<p>
 					You, as the Customer, are the Data Controller of any Personal Data
-					collected through forms created on Ikiform. Ikiform acts as the Data
+					collected through forms created on Formsquid. Formsquid acts as the Data
 					Processor, processing Personal Data on your behalf.
 				</p>
 			</section>
@@ -90,7 +90,7 @@ export default function DPA() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">5. Subprocessors</h2>
 				<p>
-					Ikiform may engage Subprocessors to process Personal Data on your
+					Formsquid may engage Subprocessors to process Personal Data on your
 					behalf. A current list of Subprocessors is available in our{" "}
 					<Link className="text-blue-500 underline" href="/legal/gdpr">
 						GDPR Policy
@@ -108,7 +108,7 @@ export default function DPA() {
 				</h2>
 				<p>
 					When transferring Personal Data outside the European Economic Area
-					(EEA), Ikiform ensures such transfers comply with applicable Data
+					(EEA), Formsquid ensures such transfers comply with applicable Data
 					Protection Laws. We rely on appropriate safeguards, such as Standard
 					Contractual Clauses (SCCs), for such transfers.
 				</p>
@@ -125,7 +125,7 @@ export default function DPA() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">8. Security Measures</h2>
 				<p>
-					Ikiform implements and maintains appropriate technical and
+					Formsquid implements and maintains appropriate technical and
 					organizational security measures to protect Personal Data against
 					accidental or unlawful destruction, loss, alteration, unauthorized
 					disclosure, or access. Details about our security practices are
@@ -136,7 +136,7 @@ export default function DPA() {
 				<h2 className="font-semibold text-2xl">9. Personal Data Breach</h2>
 				<p>
 					In the event of a Personal Data breach affecting your Personal Data,
-					Ikiform will notify you without undue delay and provide all necessary
+					Formsquid will notify you without undue delay and provide all necessary
 					information to enable you to comply with your breach notification
 					obligations under GDPR.
 				</p>
@@ -145,7 +145,7 @@ export default function DPA() {
 				<h2 className="font-semibold text-2xl">10. Termination</h2>
 				<p>
 					Upon termination of the Principal Agreement, you may request deletion
-					of your Personal Data processed by Ikiform. We will comply with such a
+					of your Personal Data processed by Formsquid. We will comply with such a
 					request within a reasonable time unless otherwise required to retain
 					the data under applicable law.
 				</p>
@@ -156,7 +156,7 @@ export default function DPA() {
 					This DPA is governed by and construed in accordance with the laws of
 					India.
 				</p>
-				<p>By using Ikiform, you agree to this Data Processing Agreement.</p>
+				<p>By using Formsquid, you agree to this Data Processing Agreement.</p>
 			</section>
 		</article>
 	);

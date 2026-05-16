@@ -1,8 +1,6 @@
-import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { FormSubmissions } from "@/components/forms/form-analytics/components/form-submissions";
-import { Button } from "@/components/ui/button";
 import { Loader } from "@/components/ui/loader";
 import { createClient } from "@/utils/supabase/server";
 
@@ -25,49 +23,25 @@ async function getAuthenticatedUser() {
 	return { user, supabase };
 }
 
-function PremiumRequired() {
-	return (
-		<div className="flex min-h-screen flex-col items-center justify-center gap-6">
-			<div className="font-semibold text-2xl">Requires Premium</div>
-			<div className="max-w-md text-center text-muted-foreground">
-				You need a premium subscription to access form submissions. Upgrade to
-				unlock all features.
-			</div>
-			<Link href="/#pricing">
-				<Button size="lg">View Pricing</Button>
-			</Link>
-		</div>
-	);
-}
-
 export default async function FormSubmissionsPage({
 	params,
 }: FormSubmissionsPageProps) {
 	const { id } = await params;
 	const { user, supabase } = await getAuthenticatedUser();
 
-	const [subscriptionResult, formResult, submissionsResult] = await Promise.all(
-		[
-			supabase.from("users").select("has_premium").eq("uid", user.id).single(),
-			supabase
-				.from("forms")
-				.select("*")
-				.eq("id", id)
-				.eq("user_id", user.id)
-				.single(),
-			supabase
-				.from("form_submissions")
-				.select("*")
-				.eq("form_id", id)
-				.order("submitted_at", { ascending: false }),
-		]
-	);
-
-	const hasPremium = subscriptionResult.data?.has_premium;
-
-	if (!hasPremium) {
-		return <PremiumRequired />;
-	}
+	const [formResult, submissionsResult] = await Promise.all([
+		supabase
+			.from("forms")
+			.select("*")
+			.eq("id", id)
+			.eq("user_id", user.id)
+			.single(),
+		supabase
+			.from("form_submissions")
+			.select("*")
+			.eq("form_id", id)
+			.order("submitted_at", { ascending: false }),
+	]);
 
 	if (formResult.error || !formResult.data) {
 		notFound();

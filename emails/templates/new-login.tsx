@@ -10,18 +10,18 @@ interface NewLoginEmailProps {
 export default function NewLoginEmail(props: NewLoginEmailProps) {
 	return (
 		<EmailLayout
-			heading="New Login to Ikiform"
+			heading="New Login to Formsquid"
 			previewText="If this wasn’t you, please contact us."
 		>
 			<Section>
 				<Text>
-					We detected a new login to your Ikiform account
+					We detected a new login to your Formsquid account
 					{props.name ? `, ${props.name}` : ""}. If this was you, you can safely
 					ignore this email.
 				</Text>
 				<Text>
 					If you did not perform this login, please{" "}
-					<Link href="mailto:hi@ikiform.com   ">contact us</Link>.
+					<Link href="mailto:hi@formsquid.com   ">contact us</Link>.
 				</Text>
 			</Section>
 			<CtaList

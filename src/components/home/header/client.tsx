@@ -245,12 +245,12 @@ const DrawerLinks = React.memo(function DrawerLinks({
 		<nav aria-label="Navigation links" className="flex w-full flex-col">
 			{links.map(({ href, label }) => (
 				<Link
-					className="flex min-h-[44px] items-center justify-between rounded-lg px-3 opacity-70 transition-all duration-200 hover:bg-accent hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98]"
+					className="group flex min-h-[44px] items-center justify-between rounded-lg px-3 opacity-70 transition-all duration-200 hover:bg-accent hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98]"
 					href={href}
 					key={href}
 				>
 					<span>{label}</span>
-					<ChevronRight aria-hidden="true" className="size-4 opacity-70" />
+					<ChevronRight aria-hidden="true" className="size-4 opacity-70 transition-transform group-hover:translate-x-1" />
 				</Link>
 			))}
 		</nav>
@@ -363,7 +363,7 @@ const MobileDrawer = React.memo(function MobileDrawer({
 				<DrawerContent className="flex flex-col gap-6 overscroll-contain p-6 pt-0 pb-10">
 					<DrawerTitle className="sr-only">Navigation Menu</DrawerTitle>
 					<DrawerDescription className="sr-only">
-						Main navigation links and user actions for Ikiform.
+						Main navigation links and user actions for Formsquid.
 					</DrawerDescription>
 					<div className="flex w-full flex-col gap-6">
 						<DrawerProfileSection signOut={signOut} user={user} />

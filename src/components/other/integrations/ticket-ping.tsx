@@ -5,9 +5,9 @@ import TicketpingChat from "@ticketping/chat-widget/react";
 export function Ticketping() {
 	return (
 		<TicketpingChat
-			appId="tp-ikiform-39"
-			teamLogoIcon="https://www.ikiform.com/favicon.ico"
-			teamSlug="ikiform"
+			appId="tp-formsquid-39"
+			teamLogoIcon="https://www.formsquid.com/favicon.ico"
+			teamSlug="formsquid"
 		/>
 	);
 }

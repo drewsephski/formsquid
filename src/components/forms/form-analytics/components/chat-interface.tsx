@@ -289,11 +289,11 @@ export const ChatInterface = memo(function ChatInterface({
 						<div className="flex flex-col items-center gap-6 py-12 text-center">
 							<div className="flex size-20 items-center justify-center rounded-2xl bg-primary/10">
 								<Image
-									alt="Ikiform"
+									alt="Formsquid"
 									className="pointer-events-none rounded-xl"
-									height={100}
-									src="/logo.svg"
-									width={100}
+									height={150}
+									src="/squid.png"
+									width={150}
 								/>
 							</div>
 							<div className="flex flex-col gap-2">

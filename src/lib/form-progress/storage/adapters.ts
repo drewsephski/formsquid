@@ -1,7 +1,7 @@
 import type { FormProgress, ProgressStorageAdapter } from "../types";
 
 export class LocalStorageAdapter implements ProgressStorageAdapter {
-	private prefix = "ikiform_progress_";
+	private prefix = "formsquid_progress_";
 
 	async save(key: string, data: FormProgress): Promise<void> {
 		try {
@@ -53,7 +53,7 @@ export class LocalStorageAdapter implements ProgressStorageAdapter {
 }
 
 export class SessionStorageAdapter implements ProgressStorageAdapter {
-	private prefix = "ikiform_progress_";
+	private prefix = "formsquid_progress_";
 
 	async save(key: string, data: FormProgress): Promise<void> {
 		try {

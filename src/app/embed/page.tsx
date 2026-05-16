@@ -11,7 +11,7 @@ interface EmbedPageProps {
 }
 
 export const metadata = {
-	title: "Embed Form - IkiForm",
+	title: "Embed Form - Formsquid",
 	description:
 		"Customize and embed your form with custom dimensions and styling.",
 };

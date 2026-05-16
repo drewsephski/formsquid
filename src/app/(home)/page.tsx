@@ -3,6 +3,7 @@ import CTA from "@/components/home/cta";
 import FaqSection from "@/components/home/faq";
 import Hero from "@/components/home/hero";
 import Pricing from "@/components/home/pricing/pricing";
+import TemplatesPreview from "@/components/home/templates-preview";
 
 export default function Home() {
 	return (
@@ -10,6 +11,7 @@ export default function Home() {
 			<main className="flex flex-col items-center">
 				<Hero />
 				<BentoFeatures />
+				<TemplatesPreview />
 				<Pricing />
 				<FaqSection />
 				<CTA />

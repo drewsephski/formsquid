@@ -19,7 +19,7 @@ export default function GDPR() {
 				</p>
 				<div className="flex flex-col gap-1">
 					<div>
-						<strong>Operator</strong>: Preet Suthar
+						<strong>Operator</strong>: Drew Sepeczi
 					</div>
 					<div>
 						<strong>Address</strong>: Juna Rabadiya, Ta: Lunawada, Dis:
@@ -29,9 +29,9 @@ export default function GDPR() {
 						<strong>Contact</strong>:
 						<Link
 							className="text-blue-500 underline"
-							href="mailto:hi@preetsuthar.me"
+							href="mailto:hi@drewsepeczi.xyz"
 						>
-							hi@preetsuthar.me
+							hi@drewsepeczi.xyz
 						</Link>
 					</div>
 				</div>
@@ -41,9 +41,9 @@ export default function GDPR() {
 				</p>
 			</section>
 			<section className="flex flex-col gap-4">
-				<h2 className="font-semibold text-2xl">Is Ikiform GDPR compliant?</h2>
+				<h2 className="font-semibold text-2xl">Is Formsquid GDPR compliant?</h2>
 				<p>
-					Yes. Ikiform's data centers and servers are located in the EU, and we
+					Yes. Formsquid's data centers and servers are located in the EU, and we
 					fully comply with the GDPR framework.
 				</p>
 				<ul className="flex list-disc flex-col gap-1 pl-6">
@@ -52,25 +52,25 @@ export default function GDPR() {
 						it, how it may be transferred, and your data protection rights.
 					</li>
 					<li>
-						All form data in Ikiform is encrypted both in transit and at rest,
+						All form data in Formsquid is encrypted both in transit and at rest,
 						and securely stored within Europe.
 					</li>
 					<li>
 						You have full control over the data you collect, store, and manage
-						through Ikiform.
+						through Formsquid.
 					</li>
 					<li>
 						We offer a Data Processing Agreement (DPA) for your convenience.
 					</li>
 				</ul>
-				<p>Please check the Ikiform DPA for more details.</p>
+				<p>Please check the Formsquid DPA for more details.</p>
 			</section>
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">
 					Do you have a Data Processing Agreement?
 				</h2>
 				<p>
-					By creating an Ikiform account and accepting our Terms and Conditions,
+					By creating an Formsquid account and accepting our Terms and Conditions,
 					professional users also agree to the terms of our Data Processing
 					Agreement (DPA) on behalf of their company. No separate signature is
 					required.
@@ -79,10 +79,10 @@ export default function GDPR() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">What happens with form data?</h2>
 				<p>
-					Ikiform provides the form-building service but does not own the
+					Formsquid provides the form-building service but does not own the
 					responses collected through forms. The form creator is responsible for
 					the data they collect and acts as the data controller for respondent
-					information. Ikiform acts as the data processor, storing data on
+					information. Formsquid acts as the data processor, storing data on
 					behalf of form creators.
 				</p>
 				<ul className="flex list-disc flex-col gap-1 pl-6">
@@ -103,10 +103,10 @@ export default function GDPR() {
 			</section>
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">
-					How Ikiform uses your personal data
+					How Formsquid uses your personal data
 				</h2>
 				<p>
-					Ikiform acts as a data controller for the personal information you
+					Formsquid acts as a data controller for the personal information you
 					provide to us in order to use our service (such as registration
 					details).
 				</p>
@@ -117,7 +117,7 @@ export default function GDPR() {
 					</li>
 					<li>
 						We only share your information with trusted service providers who
-						assist us in operating Ikiform, and these providers are required to
+							assist us in operating Formsquid, and these providers are required to
 						comply with the GDPR framework.
 					</li>
 				</ul>
@@ -126,7 +126,7 @@ export default function GDPR() {
 				<h2 className="font-semibold text-2xl">Subprocessors</h2>
 				<p>
 					We use trusted third-party subprocessors to provide and support
-					Ikiform services. Here is a list of our main subprocessors, their use,
+					Formsquid services. Here is a list of our main subprocessors, their use,
 					and links to their privacy policies:
 				</p>
 				<div className="overflow-x-auto">
@@ -245,14 +245,14 @@ export default function GDPR() {
 					personal data, you can contact our Data Protection Officer (DPO):
 				</p>
 				<div className="flex flex-col gap-1">
-					<div>DPO Name: Preet Suthar</div>
+					<div>DPO Name: Drew Sepeczi</div>
 					<div>
 						Email:{" "}
 						<Link
 							className="text-blue-500 underline"
-							href="mailto:hi@preetsuthar.me"
+							href="mailto:hi@drewsepeczi.xyz"
 						>
-							hi@preetsuthar.me
+							hi@drewsepeczi.xyz
 						</Link>
 					</div>
 					<div>

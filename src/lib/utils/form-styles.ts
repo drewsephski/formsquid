@@ -173,7 +173,7 @@ export function generateCSSSelectorStyles(settings: LocalSettings): string {
 	const config = generateFormStyles(settings);
 
 	return `
-    .ikiform-customized {
+    .formsquid-customized {
       ${config.colors?.background ? `background-color: ${config.colors.background} !important;` : ""}
       ${config.colors?.text ? `color: ${config.colors.text} !important;` : ""}
       ${config.typography?.fontFamily ? `font-family: "${config.typography.fontFamily}", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;` : ""}
@@ -183,34 +183,34 @@ export function generateCSSSelectorStyles(settings: LocalSettings): string {
       ${config.layout?.borderRadius ? `border-radius: ${getBorderRadiusValue(config.layout.borderRadius)} !important;` : ""}
     }
     
-    .ikiform-customized h1,
-    .ikiform-customized h2,
-    .ikiform-customized h3,
-    .ikiform-customized h4,
-    .ikiform-customized h5,
-    .ikiform-customized h6 {
+    .formsquid-customized h1,
+    .formsquid-customized h2,
+    .formsquid-customized h3,
+    .formsquid-customized h4,
+    .formsquid-customized h5,
+    .formsquid-customized h6 {
       ${config.typography?.fontFamily ? `font-family: "${config.typography.fontFamily}", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;` : ""}
       font-size: 1.875rem !important;
       line-height: 2.25rem !important;
       font-weight: 600 !important;
     }
-    
-    .ikiform-customized p,
-    .ikiform-customized div,
-    .ikiform-customized span,
-    .ikiform-customized input,
-    .ikiform-customized textarea,
-    .ikiform-customized select,
-    .ikiform-customized button,
-    .ikiform-customized label {
+
+    .formsquid-customized p,
+    .formsquid-customized div,
+    .formsquid-customized span,
+    .formsquid-customized input,
+    .formsquid-customized textarea,
+    .formsquid-customized select,
+    .formsquid-customized button,
+    .formsquid-customized label {
       ${config.colors?.border ? `border-color: ${config.colors.border} !important;` : ""}
       ${config.typography?.fontFamily ? `font-family: "${config.typography.fontFamily}", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;` : ""}
       ${config.typography?.fontSize ? `font-size: ${getFontSizeValue(config.typography.fontSize)} !important;` : ""}
       ${config.typography?.fontWeight ? `font-weight: ${getFontWeightValue(config.typography.fontWeight)} !important;` : ""}
     }
-    
-    .ikiform-customized .primary-button,
-    .ikiform-customized button[type="submit"] {
+
+    .formsquid-customized .primary-button,
+    .formsquid-customized button[type="submit"] {
       ${config.colors?.primary ? `background-color: ${config.colors.primary} !important;` : ""}
       ${config.colors?.primary ? `border-color: ${config.colors.primary} !important;` : ""}
     }

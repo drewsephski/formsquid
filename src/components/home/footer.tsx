@@ -8,16 +8,16 @@ import { Separator } from "../ui";
 
 const BADGES = [
 	{
-		href: "https://www.producthunt.com/products/ikiform?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-ikiform-2",
+		href: "https://www.producthunt.com/products/formsquid?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-formsquid-2",
 		img: {
 			src: "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1003917&theme=light&t=1754896632153",
-			alt: "Ikiform - An open-source alternative to Google Forms and Typeform | Product Hunt",
+			alt: "Formsquid - An open-source alternative to Google Forms and Typeform | Product Hunt",
 			width: 120,
 			height: 32,
 		},
 	},
 	{
-		href: "https://startupfa.me/s/ikiform.com?utm_source=www.ikiform.com",
+		href: "https://startupfa.me/s/formsquid.com?utm_source=www.formsquid.com",
 		img: {
 			src: "https://startupfa.me/badges/featured/default.webp",
 			alt: "Featured on Startup Fame",
@@ -41,17 +41,14 @@ const FooterLogo = React.memo(function FooterLogo() {
 		<Link className="inline-flex" href="/">
 			<span className="flex items-center gap-3 text-3xl tracking-tight">
 				<Image
-					alt="Ikiform Logo"
-					className="size-10 rounded-lg"
-					height={40}
+					alt="Formsquid Logo"
+					className="size-40 rounded-lg"
+					height={160}
 					loading="lazy"
 					quality={75}
-					src="/favicon.ico"
-					width={40}
+					src="/squid.png"
+					width={160}
 				/>
-				<span className="font-dm-sans font-semibold text-foreground">
-					Ikiform
-				</span>
 			</span>
 		</Link>
 	);
@@ -191,7 +188,7 @@ const ResourcesLinks = React.memo(function ResourcesLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://www.ikiform.com/feature-request"
+						href="https://www.formsquid.com/feature-request"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -201,7 +198,7 @@ const ResourcesLinks = React.memo(function ResourcesLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://www.ikiform.com/feedback"
+						href="https://www.formsquid.com/feedback"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -211,7 +208,7 @@ const ResourcesLinks = React.memo(function ResourcesLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://www.ikiform.com/bug-report"
+						href="https://www.formsquid.com/bug-report"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -221,7 +218,7 @@ const ResourcesLinks = React.memo(function ResourcesLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://www.ikiform.com/github"
+						href="https://www.formsquid.com/github"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -241,7 +238,7 @@ const ProductsLinks = React.memo(function ProductsLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://hextaui.com?ref=ikiform"
+						href="https://hextaui.com?ref=formsquid"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -251,7 +248,7 @@ const ProductsLinks = React.memo(function ProductsLinks() {
 				<li>
 					<Link
 						className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-						href="https://hextaui.com/blocks?ref=ikiform"
+						href="https://hextaui.com/blocks?ref=formsquid"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -267,7 +264,7 @@ const SocialLinks = React.memo(function SocialLinks() {
 	return (
 		<div className="flex flex-wrap items-center gap-4 text-muted-foreground text-sm">
 			<Link
-				aria-label="Ikiform on GitHub (opens in a new tab)"
+				aria-label="Formsquid on GitHub (opens in a new tab)"
 				className="flex items-center gap-2 transition-colors hover:text-foreground"
 				href="/github"
 				rel="noopener noreferrer"
@@ -276,7 +273,7 @@ const SocialLinks = React.memo(function SocialLinks() {
 				<FaGithub aria-hidden className="size-4" />
 			</Link>
 			<Link
-				aria-label="Ikiform on Twitter (opens in a new tab)"
+				aria-label="Formsquid on Twitter (opens in a new tab)"
 				className="flex items-center gap-2 transition-colors hover:text-foreground"
 				href="/twitter"
 				rel="noopener noreferrer"
@@ -285,7 +282,7 @@ const SocialLinks = React.memo(function SocialLinks() {
 				<FaXTwitter aria-hidden className="size-4" />
 			</Link>
 			<Link
-				aria-label="Ikiform on Discord (opens in a new tab)"
+				aria-label="Formsquid on Discord (opens in a new tab)"
 				className="flex items-center gap-2 transition-colors hover:text-foreground"
 				href="/discord"
 				rel="noopener noreferrer"
@@ -294,13 +291,13 @@ const SocialLinks = React.memo(function SocialLinks() {
 				<FaDiscord aria-hidden className="size-5" />
 			</Link>
 			<Link
-				aria-label="Email Ikiform (opens in a new tab)"
+				aria-label="Email Formsquid (opens in a new tab)"
 				className="flex items-center gap-2 transition-colors hover:text-foreground"
 				href="/email"
 				rel="noopener noreferrer"
 				target="_blank"
 			>
-				hi@ikiform.com
+				hi@formsquid.com
 			</Link>
 		</div>
 	);
@@ -323,11 +320,11 @@ export default function Footer() {
 										© {new Date().getFullYear()} Made by —{" "}
 										<Link
 											className="font-medium text-foreground transition-colors hover:underline"
-											href="https://x.com/preetsuthar17"
+											href="https://x.com/drewsephski"
 											rel="noopener noreferrer"
 											target="_blank"
 										>
-											@preetsuthar17
+											@drewsephski
 										</Link>
 									</p>
 								</div>
@@ -335,7 +332,7 @@ export default function Footer() {
 								{}
 								<div className="flex flex-col gap-4">
 									<a
-										href="https://vercel.com/open-source-program?utm_source=ikiform"
+										href="https://vercel.com/open-source-program?utm_source=formsquid"
 										rel="noopener noreferrer"
 										target="_blank"
 									>

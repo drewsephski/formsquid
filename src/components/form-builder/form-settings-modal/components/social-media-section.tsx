@@ -40,8 +40,8 @@ export function BrandingSection({
 }: BrandingSectionProps) {
 	const { user } = useAuth();
 	const socialMedia = localSettings.branding?.socialMedia || {};
-	const showIkiformBranding =
-		localSettings.branding?.showIkiformBranding !== false;
+	const showFormsquidBranding =
+		localSettings.branding?.showFormsquidBranding !== false;
 
 	const platforms = socialMedia.platforms || {};
 	const [hasChanges, setHasChanges] = useState(false as boolean);
@@ -88,7 +88,7 @@ export function BrandingSection({
 
 	const handleBrandingToggle = (show: boolean) => {
 		wrappedUpdateSettings({
-			branding: { ...localSettings.branding, showIkiformBranding: show },
+			branding: { ...localSettings.branding, showFormsquidBranding: show },
 		});
 	};
 
@@ -187,7 +187,7 @@ export function BrandingSection({
 							)}
 						</CardTitle>
 						<CardDescription id="branding-description">
-							Manage Ikiform branding and social media links
+							Manage Formsquid branding and social media links
 						</CardDescription>
 					</div>
 				</div>
@@ -197,21 +197,21 @@ export function BrandingSection({
 					<div className="flex flex-col gap-1">
 						<Label
 							className="font-medium text-sm"
-							htmlFor="ikiform-branding-toggle"
+							htmlFor="formsquid-branding-toggle"
 						>
-							Show "Powered by Ikiform"
+							Show "Powered by Formsquid"
 						</Label>
 						<p
 							className="text-muted-foreground text-xs"
-							id="ikiform-branding-description"
+							id="formsquid-branding-description"
 						>
 							Display a small attribution in the footer
 						</p>
 					</div>
 					<Switch
-						aria-describedby="ikiform-branding-description"
-						checked={showIkiformBranding}
-						id="ikiform-branding-toggle"
+						aria-describedby="formsquid-branding-description"
+						checked={showFormsquidBranding}
+						id="formsquid-branding-toggle"
 						onCheckedChange={handleBrandingToggle}
 					/>
 				</div>

@@ -1158,17 +1158,17 @@ export default function BentoFeatures() {
 								description={
 									<>
 										<span className="font-medium opacity-100">
-											Instant form creation
+											Describe your form in plain English
 										</span>
 										<span className="opacity-50">
-											—just describe it and launch. Convert visitors in seconds.
+											—AI builds it in seconds. No design skills needed.
 										</span>
 									</>
 								}
 								featured={true}
 								icon={<Bot className="size-5" />}
 								preview={<AiFormBuilderPreview />}
-								title="AI Form Builder"
+								title="AI-Powered Form Builder"
 							/>
 
 							{}
@@ -1176,16 +1176,17 @@ export default function BentoFeatures() {
 								className="col-span-1 bg-card"
 								description={
 									<>
-										Truly{" "}
 										<span className="font-medium opacity-100">
-											unlimited forms and responses
+											100 responses/month free
 										</span>
-										.<span className="opacity-50"> Grow without limits.</span>
+										<span className="opacity-50">
+											—unlimited forms. Better than Typeform's 10.
+										</span>
 									</>
 								}
 								icon={<InfinityIcon className="size-5" />}
 								preview={<UnlimitedPreview />}
-								title="Unlimited Everything"
+								title="Generous Free Tier"
 							/>
 
 							{}
@@ -1212,15 +1213,15 @@ export default function BentoFeatures() {
 								className="col-span-2"
 								description={
 									<>
-										<span className="opacity-50">Never miss a lead—</span>
+										<span className="opacity-50">AI-triggered notifications—</span>
 										<span className="font-medium opacity-100">
-											get instant alerts and automate follow-ups.
+											automate follow-ups based on responses.
 										</span>
 									</>
 								}
 								icon={<Mail className="size-5" />}
 								preview={<EmailNotificationsPreview />}
-								title="Smart Notifications"
+								title="AI Smart Notifications"
 							/>
 
 							{}

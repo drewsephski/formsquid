@@ -77,7 +77,7 @@ export async function sendFormNotification({
 		});
 		const html = await render(email, { pretty: true });
 		const result = await getResend().emails.send({
-			from: from || "Ikiform <no-reply@ikiform.com>",
+			from: from || "Formsquid <no-reply@formsquid.com>",
 			to,
 			subject,
 			html,
@@ -96,13 +96,13 @@ export async function sendWelcomeEmail({
 	name?: string;
 	customLinks?: NotificationLink[];
 }) {
-	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.ikiform.com"}/dashboard`;
+	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.formsquid.com"}/dashboard`;
 	const email = React.createElement(WelcomeEmail, { name, dashboardUrl });
 	const html = await render(email, { pretty: true });
 	return getResend().emails.send({
-		from: "Ikiform <no-reply@ikiform.com>",
+		from: "Formsquid <no-reply@formsquid.com>",
 		to,
-		subject: "Welcome to Ikiform! 🎉",
+		subject: "Welcome to Formsquid! 🎉",
 		html,
 	});
 }
@@ -115,13 +115,13 @@ export async function sendNewLoginEmail({
 	name?: string;
 	customLinks?: NotificationLink[];
 }) {
-	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.ikiform.com"}/dashboard`;
+	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.formsquid.com"}/dashboard`;
 	const email = React.createElement(NewLoginEmail, { name, dashboardUrl });
 	const html = await render(email, { pretty: true });
 	return getResend().emails.send({
-		from: "Ikiform <no-reply@ikiform.com>",
+		from: "Formsquid <no-reply@formsquid.com>",
 		to,
-		subject: "New Login to Your Ikiform Account",
+		subject: "New Login to Your Formsquid Account",
 		html,
 	});
 }
@@ -135,11 +135,11 @@ export async function sendPremiumThankYouEmail({
 	name?: string;
 	customLinks?: NotificationLink[];
 }) {
-	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.ikiform.com"}/dashboard`;
+	const dashboardUrl = `${process.env.NEXT_PUBLIC_BASE_URL || "https://www.formsquid.com"}/dashboard`;
 	const email = React.createElement(PremiumThanksEmail, { name, dashboardUrl });
 	const html = await render(email, { pretty: true });
 	return getResend().emails.send({
-		from: "Ikiform <no-reply@ikiform.com>",
+		from: "Formsquid <no-reply@formsquid.com>",
 		to,
 		subject: "Thank you for your purchase! 🎉",
 		html,

@@ -1,5 +1,5 @@
 module.exports = {
-	siteUrl: process.env.SITE_URL || "https://www.ikiform.com",
+	siteUrl: process.env.SITE_URL || "https://www.formsquid.com",
 	generateRobotsTxt: true,
 	exclude: ["/e2e-ui"],
 	robotsTxtOptions: {

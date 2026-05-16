@@ -69,12 +69,12 @@ export const SingleStepSuccessScreen: React.FC<
 				<div className="text-center">
 					{Boolean(
 						schema.settings.branding &&
-							(schema.settings.branding as any).showIkiformBranding !== false
+							(schema.settings.branding as any).showFormsquidBranding !== false
 					) && (
 						<p className="text-muted-foreground text-sm">
 							Powered by{" "}
 							<span className="font-medium text-foreground underline">
-								<Link href="https://www.ikiform.com">Ikiform</Link>
+								<Link href="https://www.formsquid.com">Formsquid</Link>
 							</span>
 						</p>
 					)}

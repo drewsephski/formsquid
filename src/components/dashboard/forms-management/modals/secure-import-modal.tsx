@@ -106,7 +106,7 @@ export function SecureImportModal({
 		let hasError = false;
 
 		if (!selectedFile) {
-			setFileError("Please choose an encrypted .ikiform file.");
+			setFileError("Please choose an encrypted .formsquid file.");
 			hasError = true;
 		} else {
 			setFileError("");
@@ -187,7 +187,7 @@ export function SecureImportModal({
 				<DialogHeader className="shrink-0 border-b px-5 py-4 sm:px-6">
 					<DialogTitle>Import Form from Encrypted File</DialogTitle>
 					<DialogDescription>
-						Decrypt a <code>.ikiform</code> file and create a new draft form.
+						Decrypt a <code>.formsquid</code> file and create a new draft form.
 					</DialogDescription>
 				</DialogHeader>
 
@@ -199,7 +199,7 @@ export function SecureImportModal({
 									<div className="flex flex-col gap-2">
 										<Label htmlFor="secure-import-file">Encrypted file</Label>
 										<Input
-											accept=".ikiform,application/json"
+											accept=".formsquid,application/json"
 											aria-invalid={!!fileError}
 											id="secure-import-file"
 											onChange={(event) => {
@@ -220,7 +220,7 @@ export function SecureImportModal({
 										>
 											{fileError ||
 												selectedFileSummary ||
-												"Upload a .ikiform encrypted export file."}
+												"Upload a .formsquid encrypted export file."}
 										</p>
 									</div>
 

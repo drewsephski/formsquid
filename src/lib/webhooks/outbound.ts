@@ -511,7 +511,7 @@ export async function testWebhook(
 
 	const payload = samplePayload || {
 		test: true,
-		message: "This is a test webhook from Ikiform.",
+		message: "This is a test webhook from Formsquid.",
 		timestamp: new Date().toISOString(),
 		webhookId: id,
 	};

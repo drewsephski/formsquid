@@ -225,9 +225,9 @@ export function ActualFormPreview({
 					}}
 				>
 					<div
-						className={`ikiform-customized flex w-full flex-col gap-6 ${
+						className={`formsquid-customized flex w-full flex-col gap-6 ${
 							layout.maxWidth === "custom" && layout.customWidth
-								? "ikiform-custom-width"
+								? "formsquid-custom-width"
 								: ""
 						}`}
 						style={{ maxWidth: formWidth, margin: "0 auto" }}
@@ -389,12 +389,12 @@ export function ActualFormPreview({
 							{}
 							{Boolean(
 								localSettings.branding &&
-									(localSettings.branding as any).showIkiformBranding !== false
+									(localSettings.branding as any).showFormsquidBranding !== false
 							) && (
 								<p className="text-muted-foreground text-sm">
 									Powered by{" "}
 									<span className="font-medium text-foreground underline">
-										Ikiform
+										Formsquid
 									</span>
 								</p>
 							)}

@@ -14,16 +14,16 @@ export default function EmailHeader() {
 					<tr>
 						<td style={leftStyle}>
 							<Img
-								alt="Ikiform"
+								alt="Formsquid"
 								height={28}
-								src="https://www.ikiform.com/favicon.ico"
+								src="https://www.formsquid.com/favicon.ico"
 								style={logoStyle}
 								width={28}
 							/>
 						</td>
 						<td style={rightStyle}>
 							<div style={rightLinksStyle}>
-								<Link href="https://ikiform.com/twitter" style={iconLinkStyle}>
+								<Link href="https://formsquid.com/twitter" style={iconLinkStyle}>
 									<svg
 										aria-hidden="true"
 										fill="currentColor"
@@ -38,7 +38,7 @@ export default function EmailHeader() {
 										/>
 									</svg>
 								</Link>
-								<Link href="https://ikiform.com/discord" style={iconLinkStyle}>
+								<Link href="https://formsquid.com/discord" style={iconLinkStyle}>
 									<svg
 										aria-label="Discord"
 										height="20"

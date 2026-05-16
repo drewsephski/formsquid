@@ -20,18 +20,17 @@ export const PRIMARY_LINKS: NavLink[] = [
 const AppLogo = React.memo(function AppLogo() {
 	return (
 		<Link
-			aria-label="Ikiform home"
+			aria-label="Formsquid home"
 			className="flex items-center gap-2 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
 			href="/"
 		>
 			<Image
 				alt=""
-				className="size-8"
-				height={32}
-				src="/favicon.ico"
-				width={32}
+				className="size-28"
+				height={112}
+				src="/squid.png"
+				width={112}
 			/>
-			<span className="font-semibold text-2xl tracking-tight">Ikiform</span>
 		</Link>
 	);
 });
@@ -42,7 +41,7 @@ export default function Header() {
 	return (
 		<nav
 			aria-label="Primary navigation"
-			className="mx-auto mt-12 flex w-full max-w-7xl items-center justify-between gap-8 font-inter text-sm"
+			className="mt-6 mx-auto flex w-full max-w-7xl items-center justify-between gap-8 font-inter text-sm"
 		>
 			<a
 				className="sr-only rounded-md bg-background px-3 py-2 shadow-md focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"

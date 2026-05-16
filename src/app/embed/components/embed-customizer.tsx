@@ -58,7 +58,7 @@ export default function EmbedCustomizer({
 		setConfig((prev) => ({ ...prev, ...updates }));
 	};
 
-	const embedUrl = `${process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://www.ikiform.com"}/forms/${formId}`;
+	const embedUrl = `${process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://www.formsquid.com"}/forms/${formId}`;
 
 	return (
 		<div className="flex flex-col gap-6">

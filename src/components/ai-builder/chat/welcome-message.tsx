@@ -17,11 +17,11 @@ export function WelcomeMessage({ mounted }: WelcomeMessageProps) {
 			<div className="flex size-12 items-center justify-center rounded-2xl bg-primary/10">
 				<Link href="/">
 					<Image
-						alt="Ikiform"
+						alt="Formsquid"
 						className={"pointer-events-none"}
-						height={69}
-						src="/logo.svg"
-						width={69}
+						height={100}
+						src="/squid.png"
+						width={100}
 					/>
 				</Link>
 			</div>

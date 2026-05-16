@@ -17,7 +17,7 @@ const CtaHeading = React.memo(function CtaHeading() {
 				Create Your First Form in No Time.
 			</h2>
 			<p className="text-center text-base text-muted-foreground md:text-lg">
-				Get started with Ikiform to build forms, surveys, collect responses, and
+				Get started with Formsquid to build forms, surveys, collect responses, and
 				more in seconds!
 			</p>
 		</div>
@@ -30,12 +30,13 @@ function PrimaryActions({ user }: { user: unknown }) {
 			{user ? (
 				<Button asChild className="rounded-full" variant="default">
 					<Link
-						className="flex h-11 w-full items-center gap-2 font-medium md:w-44"
+						className="group flex h-11 w-full items-center gap-2 font-medium md:w-44"
 						href="/dashboard"
 					>
 						Go to Dashboard{" "}
 						<svg
 							aria-hidden="true"
+							className="transition-transform group-hover:translate-x-1"
 							height="1em"
 							viewBox="0 0 24 24"
 							width="1em"
@@ -51,11 +52,11 @@ function PrimaryActions({ user }: { user: unknown }) {
 			) : (
 				<Button asChild className="rounded-full" variant="default">
 					<Link
-						className="flex h-11 w-full items-center gap-2 font-medium md:w-62"
+						className="group flex h-11 w-full items-center gap-2 font-medium md:w-62"
 						href="/login"
 					>
 						<span>Create Your First Form</span>{" "}
-						<ChevronRight aria-hidden="true" />
+						<ChevronRight aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
 					</Link>
 				</Button>
 			)}

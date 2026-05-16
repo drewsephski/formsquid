@@ -1,9 +1,9 @@
 import type { Form, FormSchema } from "@/lib/database";
 
-const ENVELOPE_FORMAT = "ikiform-form-export";
+const ENVELOPE_FORMAT = "formsquid-form-export";
 const ENVELOPE_VERSION = 1;
 const PAYLOAD_VERSION = 1;
-const AAD_CONTEXT = "ikiform-form-export-v1";
+const AAD_CONTEXT = "formsquid-form-export-v1";
 const PASS_PHRASE_MIN_LENGTH = 8;
 export const MAX_IMPORT_FILE_SIZE_BYTES = 5 * 1024 * 1024;
 

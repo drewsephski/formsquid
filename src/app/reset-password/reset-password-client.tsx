@@ -143,12 +143,12 @@ export default function ResetPasswordClient() {
 						<Link href="/">
 							<span className="flex items-center justify-center gap-2 font-semibold text-3xl tracking-tight">
 								<Image
-									alt="Ikiform Logo"
-									height={40}
-									src="/favicon.ico"
-									width={40}
+									alt="Formsquid Logo"
+									height={60}
+									src="/squid.png"
+									width={60}
 								/>
-								<span className="text-black">Ikiform</span>
+								<span className="text-black">Formsquid</span>
 							</span>
 						</Link>
 					</div>

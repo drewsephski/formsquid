@@ -181,7 +181,7 @@ export const FormsHeader = memo(function FormsHeader({
 							{onImportSecure && (
 								<CreateOptionCard
 									ctaLabel="Import file"
-									description="Import a passphrase-protected .ikiform file into a new draft form."
+									description="Import a passphrase-protected .formsquid file into a new draft form."
 									icon={Upload}
 									onClick={handleImportFromFile}
 									title="Import from File"

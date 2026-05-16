@@ -73,7 +73,7 @@ export interface LocalSettings {
 			iconSize?: "sm" | "md" | "lg";
 			position?: "footer" | "header" | "both";
 		};
-		showIkiformBranding?: boolean;
+		showFormsquidBranding?: boolean;
 	};
 	rateLimit?: {
 		enabled?: boolean;

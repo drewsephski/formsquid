@@ -2,14 +2,17 @@
 
 import {
 	Brush,
+	Bot,
 	ChevronRightCircle,
 	Code2,
 	Database,
 	Gauge,
-	Infinity,
+	Infinity as InfinityIcon,
 	ListChecks,
+	Mail,
 	ShieldBan,
 	ShieldCheck,
+	TrendingUp,
 } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
@@ -30,7 +33,7 @@ interface PricingClientProps {
 const featureList = [
 	{
 		label: "Unlimited forms & responses",
-		icon: Infinity,
+		icon: InfinityIcon,
 	},
 	{
 		label: "API & webhooks for automation",
@@ -63,9 +66,10 @@ const featureList = [
 ];
 
 const planProductIdMap = {
-	monthly: "05f52efa-2102-4dd0-9d1d-1538210d6712",
-	yearly: "4eff4c1d-56de-4111-96de-b5ec8124dd4b",
-	onetime: "2e9b8531-0d45-40df-be1c-65482eefeb85",
+	free: "",
+	monthly: "dc6a5b36-f963-49e8-aab6-893dbd4cf034",
+	yearly: "2330512c-3853-4e64-97bc-b662878b4989",
+	onetime: "c0d27454-4443-4a80-b203-275ce30a8335",
 };
 
 const PRICING = {
@@ -198,21 +202,23 @@ export default function PricingClient({ products }: PricingClientProps) {
 						aria-label={`${plan.title} – Proceed to ${user ? "checkout" : "login"}`}
 						className="block w-full"
 						href={
-							user
-								? `/checkout?products=${plan.productId}&customerEmail=${user?.email}`
-								: "/login"
+							plan.key === "free"
+								? "/login"
+								: user
+									? `/checkout?products=${plan.productId}&customerEmail=${user?.email}`
+									: "/login"
 						}
 						onClick={handlePurchaseClick}
 					>
 						<Button
 							aria-busy={purchaseLoading || undefined}
-							className="flex h-11 w-full items-center justify-between gap-2 rounded-full"
+							className="group flex h-11 w-full items-center justify-between gap-2 rounded-full"
 							disabled={purchaseLoading}
 							variant={plan.popular ? "default" : "outline"}
 						>
 							<span className="flex w-full items-center justify-between px-2">
 								{plan.ctaLabel}
-								<ChevronRightCircle />
+								<ChevronRightCircle className="transition-transform group-hover:translate-x-1" />
 							</span>
 						</Button>
 					</Link>
@@ -226,11 +232,29 @@ export default function PricingClient({ products }: PricingClientProps) {
 		);
 	}
 
+	const freeFeatures = [
+		{ label: "100 responses/month", icon: Gauge },
+		{ label: "Unlimited forms", icon: InfinityIcon },
+		{ label: "AI builder (5 forms/month)", icon: Bot },
+		{ label: "Basic analytics", icon: TrendingUp },
+		{ label: "Email notifications", icon: Mail },
+	];
+
 	const plans = React.useMemo(
 		() => [
 			{
+				key: "free",
+				title: "Free Forever",
+				byline: "No credit card required",
+				price: "$0",
+				period: "",
+				features: freeFeatures,
+				productId: planProductIdMap.free,
+				ctaLabel: "Get Started Free",
+			},
+			{
 				key: "monthly",
-				title: "Monthly Plan",
+				title: "Pro Monthly",
 				byline: PRICING.monthly.billedAs,
 				price: `$${PRICING.monthly.price}`,
 				period: PRICING.monthly.period,
@@ -251,7 +275,7 @@ export default function PricingClient({ products }: PricingClientProps) {
 			},
 			{
 				key: "yearly",
-				title: "Annual Plan",
+				title: "Pro Annual",
 				byline: PRICING.yearly.billedAs,
 				price: `$${PRICING.yearly.price}`,
 				period: PRICING.yearly.period,
@@ -275,7 +299,7 @@ export default function PricingClient({ products }: PricingClientProps) {
 				<div className="mx-auto flex w-full flex-col gap-22 border border-t-0 border-b-0 py-22">
 					<PricingHeader />
 					<div>
-						<div className="grid grid-cols-1 lg:grid-cols-3">
+						<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
 							{plans.map((plan, idx, arr) => (
 								<PlanCard
 									isEdgeLeft={idx !== arr.length - 2}

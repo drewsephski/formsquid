@@ -30,6 +30,14 @@ import {
 import { FORM_BUILDER_CONSTANTS } from "../constants";
 import type { FormBuilderHeaderProps } from "../types";
 
+function PremiumBadge() {
+	return (
+		<span className="ml-1.5 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 px-2 py-0.5 text-[10px] font-semibold text-white">
+			PRO
+		</span>
+	);
+}
+
 export const FormBuilderHeader: React.FC<FormBuilderHeaderProps> = ({
 	formSchema,
 	autoSaving,
@@ -122,7 +130,7 @@ export const FormBuilderHeader: React.FC<FormBuilderHeaderProps> = ({
 									</DropdownMenuItem>
 									<DropdownMenuItem asChild>
 										<Link href="/ai-builder">
-											<Sparkles className="size-4" /> Use Kiko
+											<Sparkles className="size-4" /> Use Kiko <PremiumBadge />
 										</Link>
 									</DropdownMenuItem>
 								</DropdownMenuContent>

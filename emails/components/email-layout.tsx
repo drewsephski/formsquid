@@ -36,7 +36,7 @@ export default function EmailLayout(props: EmailLayoutProps) {
 					<Section style={contentSectionStyle}>{props.children}</Section>
 					<Section style={footerSectionStyle}>
 						<Text style={footerTextStyle}>
-							Ikiform - Enterprise-level forms with sensible pricing.
+							Formsquid - Enterprise-level forms with sensible pricing.
 						</Text>
 					</Section>
 				</Container>

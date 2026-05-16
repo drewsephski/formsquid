@@ -3,48 +3,48 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
 	title: {
 		default: "Terms of Service",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Read the Terms of Service for Ikiform. Understand your rights and responsibilities when using our form builder platform.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Read the Terms of Service for Formsquid. Understand your rights and responsibilities when using our form builder platform.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com"),
+	metadataBase: new URL("https://www.formsquid.com"),
 	alternates: {
 		canonical: "/legal/terms",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/legal/terms",
-		siteName: "Ikiform",
+		url: "https://www.formsquid.com/legal/terms",
+		siteName: "Formsquid",
 		title: "Terms of Service",
 		description:
-			"Read the Terms of Service for Ikiform. Understand your rights and responsibilities when using our form builder platform.",
+			"Read the Terms of Service for Formsquid. Understand your rights and responsibilities when using our form builder platform.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXign8rwg0dJ6jYoGBhnl8JANmxMVgaFScK4p9XOZ",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform Terms of Service",
+				alt: "Formsquid Terms of Service",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
 		title: "Terms of Service",
 		description:
-			"Read the Terms of Service for Ikiform. Understand your rights and responsibilities when using our form builder platform.",
+			"Read the Terms of Service for Formsquid. Understand your rights and responsibilities when using our form builder platform.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXign8rwg0dJ6jYoGBhnl8JANmxMVgaFScK4p9XOZ",
 		],
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 	keywords: [
 		"terms of service",
 		"terms",
-		"Ikiform",
+		"Formsquid",
 		"user agreement",
 		"form builder",
 		"user rights",

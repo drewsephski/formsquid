@@ -3,48 +3,48 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
 	title: {
 		default: "Data Processing Agreement (DPA)",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Read the Data Processing Agreement (DPA) for Ikiform. Understand how we process and protect your data as part of our form builder services.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Read the Data Processing Agreement (DPA) for Formsquid. Understand how we process and protect your data as part of our form builder services.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com"),
+	metadataBase: new URL("https://www.formsquid.com"),
 	alternates: {
 		canonical: "/legal/dpa",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/legal/dpa",
-		siteName: "Ikiform",
+		url: "https://www.formsquid.com/legal/dpa",
+		siteName: "Formsquid",
 		title: "Data Processing Agreement (DPA)",
 		description:
-			"Read the Data Processing Agreement (DPA) for Ikiform. Understand how we process and protect your data as part of our form builder services.",
+			"Read the Data Processing Agreement (DPA) for Formsquid. Understand how we process and protect your data as part of our form builder services.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXignvHTImO0riILXEhq6B0JvATokfZO52GH7F1C4",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform DPA",
+				alt: "Formsquid DPA",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
 		title: "Data Processing Agreement (DPA)",
 		description:
-			"Read the Data Processing Agreement (DPA) for Ikiform. Understand how we process and protect your data as part of our form builder services.",
+			"Read the Data Processing Agreement (DPA) for Formsquid. Understand how we process and protect your data as part of our form builder services.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXignvHTImO0riILXEhq6B0JvATokfZO52GH7F1C4",
 		],
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 	keywords: [
 		"data processing agreement",
 		"DPA",
-		"Ikiform",
+		"Formsquid",
 		"data protection",
 		"compliance",
 		"form builder",

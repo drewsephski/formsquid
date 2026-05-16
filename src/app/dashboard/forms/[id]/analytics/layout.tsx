@@ -4,48 +4,48 @@ import "@/app/globals.css";
 export const metadata: Metadata = {
 	title: {
 		default: "Analytics",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Analyze your form responses with Ikiform Analytics. Gain insights, visualize trends, and make data-driven decisions with our open-source analytics tools.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Analyze your form responses with Formsquid Analytics. Gain insights, visualize trends, and make data-driven decisions with our open-source analytics tools.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com/dashboard/forms/analytics"),
+	metadataBase: new URL("https://www.formsquid.com/dashboard/forms/analytics"),
 	alternates: {
 		canonical: "/dashboard/forms/analytics",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/dashboard/forms/analytics",
-		siteName: "Ikiform",
-		title: "Analytics | Ikiform",
+		url: "https://www.formsquid.com/dashboard/forms/analytics",
+		siteName: "Formsquid",
+		title: "Analytics | Formsquid",
 		description:
-			"Visualize and analyze your form data with Ikiform Analytics. Unlock actionable insights and improve your workflow.",
+			"Visualize and analyze your form data with Formsquid Analytics. Unlock actionable insights and improve your workflow.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXignXLo3C0Y9Qowsp7KUqeRL5mnCNlb0zEZuj1F8",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform Analytics Dashboard",
+				alt: "Formsquid Analytics Dashboard",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
-		title: "Analytics | Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
+		title: "Analytics | Formsquid",
 		description:
-			"Explore analytics for your forms and responses with Ikiform. Visualize trends and make informed decisions.",
+			"Explore analytics for your forms and responses with Formsquid. Visualize trends and make informed decisions.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXignXLo3C0Y9Qowsp7KUqeRL5mnCNlb0zEZuj1F8",
 		],
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 		"analytics",
 		"form analytics",
 		"data visualization",
-		"Ikiform analytics",
+		"Formsquid analytics",
 		"survey insights",
 		"data trends",
 		"form responses",

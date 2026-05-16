@@ -16,9 +16,9 @@ interface Faq {
 
 const faqs = [
 	{
-		question: "What is Ikiform?",
+		question: "What is Formsquid?",
 		answer:
-			"Ikiform is an open-source alternative to Google Forms. It helps you create beautiful, interactive forms easily.",
+			"Formsquid is an open-source alternative to Google Forms. It helps you create beautiful, interactive forms easily.",
 	},
 	{
 		question: "Is there a free trial?",
@@ -26,9 +26,9 @@ const faqs = [
 			"Yes, there is a 14-day free trial without any credit card required. You can cancel anytime.",
 	},
 	{
-		question: "Why use Ikiform instead of google form or typeform?",
+		question: "Why use Formsquid instead of google form or typeform?",
 		answer:
-			"Ikiform is open source and gives you full control over your data and branding. There are no hidden costs, and you can self-host for extra privacy and flexibility.",
+			"Formsquid is open source and gives you full control over your data and branding. There are no hidden costs, and you can self-host for extra privacy and flexibility.",
 	},
 	{
 		question: "What types of forms can I create?",
@@ -48,7 +48,7 @@ const faqs = [
 	{
 		question: "Is the data I submit shared with anyone?",
 		answer:
-			"No, your data is not sold or shared with third parties except trusted providers needed to run Ikiform.",
+			"No, your data is not sold or shared with third parties except trusted providers needed to run Formsquid.",
 	},
 	{
 		question: "Can I customize my forms?",
@@ -63,7 +63,7 @@ const faqs = [
 					You can suggest any features at{" "}
 					<Link
 						className="underline"
-						href="https://insigh.to/b/ikiform"
+						href="https://insigh.to/b/formsquid"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -91,21 +91,21 @@ const faqs = [
 	{
 		question: "Can I delete my data?",
 		answer:
-			"Yes. You can request access or deletion of your data at any time by emailing hi@ikiform.com.",
+			"Yes. You can request access or deletion of your data at any time by emailing hi@formsquid.com.",
 	},
 	{
 		question: "Who owns my form submission data?",
-		answer: "You own all data you collect. Ikiform just stores it for you.",
+		answer: "You own all data you collect. Formsquid just stores it for you.",
 	},
 	{
-		question: "Is Ikiform open-source?",
+		question: "Is Formsquid open-source?",
 		answer: (
 			<>
 				<p>
-					Ikiform is completely open-source and available on{" "}
+					Formsquid is completely open-source and available on{" "}
 					<Link
 						className="underline"
-						href="https://github.com/preetsuthar17/Ikiform"
+						href="https://github.com/drewsephski/formsquid"
 						rel="noopener noreferrer"
 						target="_blank"
 					>

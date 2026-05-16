@@ -240,7 +240,7 @@ export const useSingleStepForm = (
 
 				if (schema.settings.redirectUrl && !shouldShowQuizResults) {
 					setTimeout(() => {
-						window.location.href = `${schema.settings.redirectUrl}?ref=ikiform`;
+						window.location.href = `${schema.settings.redirectUrl}?ref=formsquid`;
 					}, 2000);
 				}
 			} else if (result.error === "Bot detected") {

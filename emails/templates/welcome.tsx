@@ -10,7 +10,7 @@ interface WelcomeEmailProps {
 export default function WelcomeEmail(props: WelcomeEmailProps) {
 	return (
 		<EmailLayout
-			heading="Welcome to Ikiform! 🎉"
+			heading="Welcome to Formsquid! 🎉"
 			previewText="Create beautiful forms, collect responses, and analyze your data."
 		>
 			<Section>

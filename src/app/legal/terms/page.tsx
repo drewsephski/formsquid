@@ -15,7 +15,7 @@ export default function Terms() {
 					By accessing the website at{" "}
 					<Link
 						className="text-blue-500 underline"
-						href="https://www.ikiform.com"
+						href="https://www.formsquid.com"
 					>
 						https:
 					</Link>
@@ -45,7 +45,7 @@ export default function Terms() {
 					</li>
 					<li>
 						attempt to decompile or reverse engineer any software contained on
-						Ikiform's website or services;
+						Formsquid's website or services;
 					</li>
 					<li>
 						remove any copyright or other proprietary notations from the
@@ -58,25 +58,25 @@ export default function Terms() {
 				</ul>
 				<p>
 					This license shall automatically terminate if you violate any of these
-					restrictions and may be terminated by Ikiform at any time. Upon
+					restrictions and may be terminated by Formsquid at any time. Upon
 					terminating your viewing of these materials or upon the termination of
 					this license, you must destroy any downloaded materials in your
 					possession whether in electronic or printed format.
 				</p>
 				<p>
-					Ikiform may display your logo on its website, app, or marketing
+					Formsquid may display your logo on its website, app, or marketing
 					materials.
 				</p>
 			</section>
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">3. Disclaimer</h2>
 				<p>
-					The materials on Ikiform's website and services are provided on an 'as
-					is' basis. Ikiform makes no warranties, expressed or implied, and
+					The materials on Formsquid's website and services are provided on an 'as
+					is' basis. Formsquid makes no warranties, expressed or implied, and
 					hereby disclaims and negates all other warranties including, without
 					limitation, implied warranties or conditions of merchantability,
 					fitness for a particular purpose, or non-infringement of intellectual
-					property or other violation of rights. Further, Ikiform does not
+					property or other violation of rights. Further, Formsquid does not
 					warrant or make any representations concerning the accuracy, likely
 					results, or reliability of the use of the materials on its website or
 					otherwise relating to such materials or on any sites linked to this
@@ -90,10 +90,10 @@ export default function Terms() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">4. Limitations</h2>
 				<p>
-					In no event shall Ikiform or its suppliers be liable for any damages
+					In no event shall Formsquid or its suppliers be liable for any damages
 					(including, without limitation, damages for loss of data or profit, or
 					due to business interruption) arising out of the use or inability to
-					use the materials on Ikiform's website or services, even if Ikiform or
+					use the materials on Formsquid's website or services, even if Formsquid or
 					an authorized representative has been notified orally or in writing of
 					the possibility of such damage. Because some jurisdictions do not
 					allow limitations on implied warranties, or limitations of liability
@@ -104,29 +104,29 @@ export default function Terms() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">5. Accuracy of Materials</h2>
 				<p>
-					The materials appearing on Ikiform's website or app could include
-					technical, typographical, or photographic errors. Ikiform does not
+					The materials appearing on Formsquid's website or app could include
+					technical, typographical, or photographic errors. Formsquid does not
 					warrant that any of the materials on its website or app are accurate,
-					complete, or current. Ikiform may make changes to the materials
+					complete, or current. Formsquid may make changes to the materials
 					contained on its website or app at any time without notice. However,
-					Ikiform does not make any commitment to update the materials.
+					Formsquid does not make any commitment to update the materials.
 				</p>
 			</section>
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">6. Links</h2>
 				<p>
-					Ikiform has not reviewed all of the sites linked to its website and is
+					Formsquid has not reviewed all of the sites linked to its website and is
 					not responsible for the contents of any such linked site. The
-					inclusion of any link does not imply endorsement by Ikiform of the
+					inclusion of any link does not imply endorsement by Formsquid of the
 					site. Use of any such linked website is at the user's own risk.
 				</p>
 			</section>
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">7. Cancellation & Refunds</h2>
 				<p>
-					You can cancel your subscription at any time. Ikiform has a no-refund
+					You can cancel your subscription at any time. Formsquid has a no-refund
 					policy except in cases of technical issues originating from the
-					Ikiform platform. In such cases, please contact us and we will address
+					Formsquid platform. In such cases, please contact us and we will address
 					the issue. For yearly plans, refunds are provided on a pro-rata basis
 					excluding the month of cancellation and payment gateway charges. For
 					monthly plans, refunds are processed after deducting payment gateway
@@ -136,7 +136,7 @@ export default function Terms() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">8. Fair Usage Policy</h2>
 				<p>
-					You may use Ikiform for personal and commercial purposes within fair
+					You may use Formsquid for personal and commercial purposes within fair
 					usage limits. Abuse of the platform is strictly prohibited. You may
 					create unlimited forms under our fair usage policy. If your usage
 					consistently exceeds reasonable limits, you may be asked to upgrade to
@@ -146,7 +146,7 @@ export default function Terms() {
 			<section className="flex flex-col gap-4">
 				<h2 className="font-semibold text-2xl">9. Modifications</h2>
 				<p>
-					Ikiform may revise these terms of service for its website or services
+					Formsquid may revise these terms of service for its website or services
 					at any time without notice. By using this website or app you are
 					agreeing to be bound by the then current version of these terms of
 					service.

@@ -5,11 +5,11 @@ export function generateApiKey(): string {
 	const timestamp = Date.now().toString(36);
 	const randomPart = Math.random().toString(36).substring(2, 15);
 	const randomPart2 = Math.random().toString(36).substring(2, 15);
-	return `ikiform_${timestamp}_${randomPart}${randomPart2}`;
+	return `formsquid_${timestamp}_${randomPart}${randomPart2}`;
 }
 
 export function isValidApiKeyFormat(apiKey: string): boolean {
-	return /^ikiform_[a-z0-9]+_[a-z0-9]+$/.test(apiKey);
+	return /^formsquid_[a-z0-9]+_[a-z0-9]+$/.test(apiKey);
 }
 
 export async function generateFormApiKey(formId: string): Promise<{

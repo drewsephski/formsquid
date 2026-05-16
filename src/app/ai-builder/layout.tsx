@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-	title: "AI Form Builder - Create Forms with AI | ikiform",
+	title: "AI Form Builder - Create Forms with AI | Formsquid",
 	description:
 		"Create beautiful forms using our AI-powered form builder. Design, customize, and deploy forms in minutes with intelligent assistance.",
 	keywords:

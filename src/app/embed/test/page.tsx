@@ -20,7 +20,7 @@ import {
 } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-	title: "Embed Test - IkiForm",
+	title: "Embed Test - Formsquid",
 	description: "Test page to demonstrate form embedding capabilities",
 };
 

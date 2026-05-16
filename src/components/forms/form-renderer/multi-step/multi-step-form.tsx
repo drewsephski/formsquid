@@ -79,12 +79,12 @@ function SuccessScreen({ schema }: { schema: FormSchema }) {
 				</Card>
 				{Boolean(
 					schema.settings.branding &&
-						(schema.settings.branding as any).showIkiformBranding !== false
+						(schema.settings.branding as any).showFormsquidBranding !== false
 				) && (
 					<p className="text-center text-muted-foreground text-sm">
 						Powered by{" "}
 						<span className="font-medium text-foreground underline">
-							Ikiform
+							Formsquid
 						</span>
 					</p>
 				)}
@@ -348,11 +348,11 @@ function FormFooter({ schema }: { schema: FormSchema }) {
 				)}
 			{Boolean(
 				schema.settings.branding &&
-					(schema.settings.branding as any).showIkiformBranding !== false
+					(schema.settings.branding as any).showFormsquidBranding !== false
 			) && (
 				<p className="text-muted-foreground text-sm">
 					Powered by{" "}
-					<span className="font-medium text-foreground underline">Ikiform</span>
+					<span className="font-medium text-foreground underline">Formsquid</span>
 				</p>
 			)}
 		</div>

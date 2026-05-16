@@ -25,14 +25,14 @@ if (!POLAR_ORGANIZATION_ID) {
 // Initialize Polar SDK
 const polar = new Polar({
 	accessToken: POLAR_ACCESS_TOKEN,
-	server: "production",
+	server: "sandbox",
 });
 
 // Product configurations with better names
 const PRODUCTS = [
 	{
 		id: "05f52efa-2102-4dd0-9d1d-1538210d6712",
-		name: "Ikiform Pro - Monthly",
+		name: "Formsquid Pro - Monthly",
 		description:
 			"Unlock unlimited forms, AI-powered analytics, and advanced features with our monthly Pro plan",
 		price: 1900, // $19.00 in cents
@@ -42,7 +42,7 @@ const PRODUCTS = [
 	},
 	{
 		id: "4eff4c1d-56de-4111-96de-b5ec8124dd4b",
-		name: "Ikiform Pro - Yearly",
+		name: "Formsquid Pro - Yearly",
 		description:
 			"Get 53% savings with our annual Pro plan. All the features you need for building powerful forms",
 		price: 900, // $9.00 per month in cents
@@ -52,16 +52,16 @@ const PRODUCTS = [
 	},
 	{
 		id: "2e9b8531-0d45-40df-be1c-65482eefeb85",
-		name: "Ikiform Pro - Lifetime",
+		name: "Formsquid Pro - Lifetime",
 		description:
-			"One-time payment for lifetime access to all Ikiform Pro features. Never pay again",
+			"One-time payment for lifetime access to all Formsquid Pro features. Never pay again",
 		price: 11_900, // $119.00 in cents
 		currency: "USD",
 	},
 ];
 
 async function createProducts() {
-	console.log("🚀 Starting Polar product creation for Ikiform...\n");
+	console.log("🚀 Starting Polar product creation for Formsquid...\n");
 
 	try {
 		console.log("📡 Testing Polar connection...");

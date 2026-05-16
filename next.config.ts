@@ -19,22 +19,22 @@ const nextConfig: NextConfig = {
 		return [
 			{
 				source: "/feedback",
-				destination: "https://www.ikiform.com/f/feedback-form-ag334n",
+				destination: "https://www.formsquid.com/f/feedback-form-ag334n",
 				permanent: false,
 			},
 			{
 				source: "/feature-request",
-				destination: "https://www.ikiform.com/f/feature-request-form-zo0tg5",
+				destination: "https://www.formsquid.com/f/feature-request-form-zo0tg5",
 				permanent: false,
 			},
 			{
 				source: "/bug-report",
-				destination: "https://www.ikiform.com/f/bug-report-form-82iwa5",
+				destination: "https://www.formsquid.com/f/bug-report-form-82iwa5",
 				permanent: false,
 			},
 			{
 				source: "/github",
-				destination: "https://github.com/preetsuthar17/ikiform",
+				destination: "https://github.com/drewsephski/formsquid",
 				permanent: false,
 			},
 			{
@@ -44,12 +44,12 @@ const nextConfig: NextConfig = {
 			},
 			{
 				source: "/email",
-				destination: "mailto:hi@ikiform.com",
+				destination: "mailto:hi@formsquid.com",
 				permanent: false,
 			},
 			{
 				source: "/twitter",
-				destination: "https://x.com/preetsuthar17",
+				destination: "https://x.com/drewsephski",
 				permanent: false,
 			},
 		];

@@ -4,48 +4,48 @@ import "@/app/globals.css";
 export const metadata: Metadata = {
 	title: {
 		default: "Form Editor",
-		template: "%s — Ikiform",
+		template: "%s — Formsquid",
 	},
 	description:
-		"Create and customize forms easily with the Ikiform Form Editor. Build, edit, and manage your forms with our intuitive, open-source editor.",
-	applicationName: "Ikiform",
-	authors: [{ name: "Preet Suthar", url: "https://preetsuthar.me" }],
-	creator: "Ikiform",
-	publisher: "Ikiform",
+		"Create and customize forms easily with the Formsquid Form Editor. Build, edit, and manage your forms with our intuitive, open-source editor.",
+	applicationName: "Formsquid",
+	authors: [{ name: "Drew Sepeczi", url: "https://drewsepeczi.xyz" }],
+	creator: "Formsquid",
+	publisher: "Formsquid",
 	formatDetection: {
 		email: false,
 		address: false,
 		telephone: false,
 	},
-	metadataBase: new URL("https://www.ikiform.com/form-builder"),
+	metadataBase: new URL("https://www.formsquid.com/form-builder"),
 	alternates: {
 		canonical: "/form-builder",
 	},
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://www.ikiform.com/form-builder",
-		siteName: "Ikiform",
-		title: "Form Editor | Ikiform",
+		url: "https://www.formsquid.com/form-builder",
+		siteName: "Formsquid",
+		title: "Form Editor | Formsquid",
 		description:
-			"Design and edit your forms with Ikiform's powerful Form Editor. Drag-and-drop fields, customize layouts, and streamline your form creation process.",
+			"Design and edit your forms with Formsquid's powerful Form Editor. Drag-and-drop fields, customize layouts, and streamline your form creation process.",
 		images: [
 			{
 				url: "https://av5on64jc4.ufs.sh/f/jYAIyA6pXignXLo3C0Y9Qowsp7KUqeRL5mnCNlb0zEZuj1F8",
 				width: 1200,
 				height: 630,
-				alt: "Ikiform Form Editor",
+				alt: "Formsquid Form Editor",
 				type: "image/png",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		site: "@Ikiform",
-		creator: "@Ikiform",
-		title: "Form Editor | Ikiform",
+		site: "@Formsquid",
+		creator: "@Formsquid",
+		title: "Form Editor | Formsquid",
 		description:
-			"Build and edit forms effortlessly with Ikiform's open-source Form Editor. Customize fields, layouts, and more.",
+			"Build and edit forms effortlessly with Formsquid's open-source Form Editor. Customize fields, layouts, and more.",
 		images: [
 			"https://av5on64jc4.ufs.sh/f/jYAIyA6pXignXLo3C0Y9Qowsp7KUqeRL5mnCNlb0zEZuj1F8",
 		],
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 		"form editor",
 		"form builder",
 		"custom forms",
-		"Ikiform editor",
+		"Formsquid editor",
 		"drag and drop forms",
 		"form customization",
 		"open source form builder",

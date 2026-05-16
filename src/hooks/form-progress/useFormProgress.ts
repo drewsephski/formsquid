@@ -48,7 +48,7 @@ export function useFormProgress(
 		if (!storageRef.current) {
 			storageRef.current = new FormProgressStorage(finalConfig);
 
-			const existingSessionKey = `ikiform_session_${formId}`;
+			const existingSessionKey = `formsquid_session_${formId}`;
 			const existingSessionId = localStorage.getItem(existingSessionKey);
 
 			if (existingSessionId) {
@@ -162,7 +162,7 @@ export function useFormProgress(
 		try {
 			await storageRef.current.deleteProgress(formId, sessionIdRef.current);
 
-			const existingSessionKey = `ikiform_session_${formId}`;
+			const existingSessionKey = `formsquid_session_${formId}`;
 			localStorage.removeItem(existingSessionKey);
 
 			setState((prev: FormProgressState) => ({

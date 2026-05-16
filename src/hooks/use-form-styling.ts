@@ -136,7 +136,7 @@ export function useFormStyling(schema: FormSchema) {
 	}, [(schema.settings as any)?.colors, (schema.settings as any)?.typography]);
 
 	const getFormClasses = () => {
-		const classes = ["ikiform-customized", "w-full", "ikiform-minimal"];
+		const classes = ["formsquid-customized", "w-full", "formsquid-minimal"];
 		return classes.join(" ");
 	};
 

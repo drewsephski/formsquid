@@ -15,7 +15,7 @@ export default function PremiumThanksEmail(props: PremiumThanksEmailProps) {
 		>
 			<Section>
 				<Text>
-					Thank you{props.name ? `, ${props.name}` : ""} for purchasing Ikiform
+					Thank you{props.name ? `, ${props.name}` : ""} for purchasing Formsquid
 					Premium! You now have access to all premium features.
 				</Text>
 				<Text>

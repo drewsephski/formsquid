@@ -3,7 +3,7 @@
 set -euo pipefail
 
 BASE_URL="${1:-http://127.0.0.1:3000}"
-SESSION="${AB_SESSION:-ikiform-live}"
+SESSION="${AB_SESSION:-formsquid-live}"
 EMAIL="${AB_EMAIL:-}"
 PASSWORD="${AB_PASSWORD:-}"
 

@@ -244,7 +244,7 @@ test("secure export/import flow handles tampered files and wrong passphrases", a
 	await page.getByRole("button", { name: /export encrypted file/i }).click();
 	const download = await downloadPromise;
 	const downloadPath = await download.path();
-	expect(downloadPath, "Expected downloaded .ikiform file path").toBeTruthy();
+	expect(downloadPath, "Expected downloaded .formsquid file path").toBeTruthy();
 
 	const encryptedFilePath = downloadPath as string;
 	const encryptedRaw = await fs.readFile(encryptedFilePath, "utf8");
@@ -257,7 +257,7 @@ test("secure export/import flow handles tampered files and wrong passphrases", a
 
 	const tamperedPath = path.join(
 		os.tmpdir(),
-		`ikiform-tampered-${Date.now()}.ikiform`
+		`formsquid-tampered-${Date.now()}.formsquid`
 	);
 	await fs.writeFile(tamperedPath, JSON.stringify(encryptedJson), "utf8");
 
